@@ -8,7 +8,7 @@ cycler==0.12.1
 debugpy==1.8.14
 decorator==5.2.1
 descriptastorus==2.8.0
-dgl @ file:///home/jovyan/minsu/yewon/Install_SW/dgl-2.4.0%2Bcu121-cp311-cp311-manylinux1_x86_64.whl#sha256=ea4bee170da42bb8a3f6e603d519ea3addfc8db0626aa12e0823e78996a57cc2
+dgl @ https://data.dgl.ai/wheels/torch-2.4/cu121/dgl-2.4.0%2Bcu121-cp311-cp311-manylinux1_x86_64.whl
 einops==0.8.1
 einx==0.3.0
 executing==2.2.0
@@ -87,7 +87,7 @@ stack-data==0.6.3
 sympy==1.13.3
 threadpoolctl==3.6.0
 torch==2.4.0+cu121
-torch_scatter @ file:///home/jovyan/minsu/yewon/Install_SW/torch_scatter-2.1.2%2Bpt24cu121-cp311-cp311-linux_x86_64.whl#sha256=364286ca7ea60da394ceab08746fccfe0a45c182e3ac6990e9e056dad9328074
+torch_scatter @ https://data.pyg.org/whl/torch-2.4.0%2Bcu121/torch_scatter-2.1.2%2Bpt24cu121-cp311-cp311-linux_x86_64.whl
 torchmetrics==1.8.1
 tornado==6.5.1
 tqdm==4.67.1
